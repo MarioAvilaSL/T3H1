@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🚗 GESTIÓN CENTRAL DE VEHÍCULOS</title>
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+
+<body class="bg-gray-800 min-h-screen flex">
+    
+    <aside class="w-64 bg-gray-900 shadow-2xl p-6 flex flex-col justify-between">
+        <div>
+            <h2 class="text-3xl font-extrabold text-white mb-8 border-b border-blue-600 pb-2">
+                ⚙️ Dashboard
+            </h2>
+            <nav>
+                <ul class="space-y-3">
+                    <li>
+                        <a href="/index.html" 
+                           class="block p-3 rounded-xl text-gray-300 font-medium transition duration-300 hover:bg-blue-600 hover:text-white hover:shadow-lg">
+                            Visualización de Vehículos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/src/paginas/vehiculos.html" 
+                           class="block p-3 rounded-xl bg-blue-600 text-white font-bold shadow-lg shadow-blue-500/50 transform translate-x-1">
+                            Administración de Vehículos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/src/paginas/ventas.html" 
+                           class="block p-3 rounded-xl text-gray-300 font-medium transition duration-300 hover:bg-red-600 hover:text-white hover:shadow-lg">
+                            Administración de Ventas
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        
+        <div class="text-xs text-gray-500 mt-8">
+            Sistema Concesionario V.1.0
+        </div>
+    </aside>
+
+    <main class="flex-1 p-10 bg-gray-100 rounded-l-3xl shadow-inner">
+        <h1 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-gray-300 pb-2">
+            Gestión Detallada de Inventario 📋
+        </h1>
+
+        <div class="p-4 bg-white rounded-2xl shadow-xl">
+            
+            <div class="mb-6 flex justify-end">
+                <button id="ingresar-vehiculo"
+                    class="flex items-center bg-green-600 text-white py-3 px-6 rounded-full font-extrabold text-lg shadow-lg shadow-green-600/50 transform transition-all duration-300 hover:scale-[1.02] hover:bg-green-700 active:scale-95">
+                    ➕ Ingresar Nuevo Vehículo
+                </button>
+            </div>
+            
+            <div class="overflow-x-auto">
+                <table class="min-w-full table-auto border-collapse">
+                    <thead>
+                        <tr class="bg-blue-600 text-white text-left shadow-md">
+                            <th class="px-4 py-3 rounded-tl-xl">Bastidor</th>
+                            <th class="px-4 py-3">Marca</th>
+                            <th class="px-4 py-3">Modelo</th>
+                            <th class="px-4 py-3">Precio</th>
+                            <th class="px-4 py-3 text-center">Stock</th>
+                            <th class="px-4 py-3 text-center">Desc.</th>
+                            <th class="px-4 py-3">Ficha Técnica</th>
+                            <th class="px-4 py-3">Equipamiento</th>
+                            <th class="px-4 py-3 rounded-tr-xl text-center">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="vehiculos-table" class="divide-y divide-gray-200">
+                        <tr class="hover:bg-blue-50 transition duration-150 ease-in-out">
+                            <td class="px-4 py-3 font-mono text-sm text-gray-600">CHAS-12345</td>
+                            <td class="px-4 py-3 font-semibold text-gray-800">Toyota</td>
+                            <td class="px-4 py-3">Corolla GT</td>
+                            <td class="px-4 py-3 text-green-700 font-bold">$35,000</td>
+                            <td class="px-4 py-3 text-center">5</td>
+                            <td class="px-4 py-3 text-center text-red-500 font-bold">10%</td>
+                            <td class="px-4 py-3 text-gray-500 italic">Ver Detalles</td>
+                            <td class="px-4 py-3 text-gray-500 italic">Ver Extras</td>
+                            <td class="px-4 py-3 flex space-x-2 justify-center">
+                                <button class="text-yellow-600 hover:text-yellow-800 transition duration-150" title="Editar">✏️</button>
+                                <button class="text-red-600 hover:text-red-800 transition duration-150" title="Eliminar">🗑️</button>
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </main>
+    <script type="module" src="/src/vistas/vehiculoV.ts"></script>
+</body>
+
+</html>

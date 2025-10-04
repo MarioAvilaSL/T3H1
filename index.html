@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌟 INVENTARIO DE VEHÍCULOS DISPONIBLES</title>
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+
+<body class="bg-gray-800 min-h-screen flex">
+    
+    <aside class="w-64 bg-gray-900 shadow-2xl p-6 flex flex-col justify-between">
+        <div>
+            <h2 class="text-3xl font-extrabold text-white mb-8 border-b border-blue-600 pb-2">
+                ⚙️ Dashboard
+            </h2>
+            <nav>
+                <ul class="space-y-3">
+                    <li>
+                        <a href="/index.html" 
+                           class="block p-3 rounded-xl bg-blue-600 text-white font-bold shadow-lg shadow-blue-500/50 transform translate-x-1">
+                            Visualización de Vehículos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/src/paginas/vehiculos.html" 
+                           class="block p-3 rounded-xl text-gray-300 font-medium transition duration-300 hover:bg-red-600 hover:text-white hover:shadow-lg">
+                            Administración de Vehículos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/src/paginas/ventas.html" 
+                           class="block p-3 rounded-xl text-gray-300 font-medium transition duration-300 hover:bg-red-600 hover:text-white hover:shadow-lg">
+                            Administración de Ventas
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        
+        <div class="text-xs text-gray-500 mt-8">
+            Sistema Concesionario V.1.0
+        </div>
+    </aside>
+
+    <main class="flex-1 p-10 bg-gray-100 rounded-l-3xl shadow-inner">
+        <h1 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-gray-300 pb-2">
+            Inventario General: Modelos Disponibles ✨
+        </h1>
+
+        <div id="vehiculo-cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition-all duration-300 hover:scale-[1.03] hover:shadow-2xl hover:shadow-indigo-500/30">
+                <div class="bg-gray-200 h-40 flex items-center justify-center text-gray-500 font-semibold italic">
+                    [IMAGEN DEL VEHÍCULO] 📸
+                </div>
+                
+                <div class="p-5">
+                    <h3 class="text-2xl font-extrabold text-gray-900 leading-tight mb-1">
+                        Marca del Auto
+                    </h3>
+                    <p class="text-lg font-semibold text-blue-600 mb-4">
+                        Modelo 2025
+                    </p>
+
+                    <div class="space-y-2 mb-4 text-sm">
+                        <div class="flex justify-between">
+                            <span class="font-medium text-gray-600">Stock:</span>
+                            <span class="font-bold text-green-700">5 Unidades</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="font-medium text-gray-600">Descuento Aplicado:</span>
+                            <span class="font-bold text-red-500">10% OFF</span>
+                        </div>
+                    </div>
+
+                    <div class="border-t pt-3 mt-4">
+                        <p class="text-sm font-medium text-gray-500">Precio Inicial:</p>
+                        <p class="text-3xl font-black text-indigo-700">
+                            $32,000.00
+                        </p>
+                    </div>
+
+                    <button class="mt-4 w-full bg-indigo-500 text-white py-3 rounded-lg font-bold shadow-lg shadow-indigo-500/50 hover:bg-indigo-600 transition-all duration-200">
+                        Ver Ficha Técnica 🔍
+                    </button>
+                </div>
+            </div>
+            
+            </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
